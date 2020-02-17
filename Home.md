@@ -7,3 +7,15 @@ sudo apt install curl
 ```
 curl -sSL http://get.gazebosim.org | sh
 ```
+3. Clone this repository
+```
+git clone 
+```
+4. Make a build directory
+```
+cd cassie-gazebo-sim/plugin
+mkdir build
+cd build
+cmake ..
+make
+```
